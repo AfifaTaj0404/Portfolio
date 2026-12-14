@@ -232,7 +232,7 @@ export default function Hero() {
               <div className="relative w-72 h-72 sm:w-80 sm:h-80 lg:w-96 lg:h-96 rounded-full overflow-hidden border-4 border-yellow-500/30 shadow-2xl">
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent z-10" />
                 <Image
-                  src="/photo.png"
+                  src="/Photo.jpg"
                   alt="Anurag Sharma"
                   width={400}
                   height={400}
