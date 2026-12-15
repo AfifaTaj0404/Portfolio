@@ -5,25 +5,28 @@ import { Briefcase } from "lucide-react";
 
 const experienceData = [
   {
-    date: "May 2025 – July 2025",
-    role: "Full Stack Developer Intern & Team Lead",
-    company: "Trustique Assist Pvt Ltd",
-    points: [
-      "Built scalable web applications using Next.js, Node.js, and Supabase",
-      "Implemented authentication and role-based access control",
-      "Led sprint planning and coordinated team development",
-      "Promoted to Team Lead for performance and delivery",
+     date: "August 2025 – March 2026",
+  role: "MERN Stack Developer Intern",
+  company: "Inventron Technologies",
+  points: [
+    "Developed web applications using MongoDB, Express.js, React.js, and Node.js",
+    "Worked with Next.js to build responsive and dynamic web applications",
+    "Designed and integrated REST APIs for frontend and backend communication",
+    "Worked with MySQL and SQL for database management and queries",
+    "Collaborated with team members to develop and improve application features",
     ],
   },
   {
-    date: "Sep 2024 – Nov 2024",
-    role: "Full Stack Developer Intern",
-    company: "BitBattles ESP Pvt Ltd",
-    points: [
-      "Developed REST APIs for frontend-backend integration",
-      "Optimized MongoDB queries to improve performance",
-      "Performed API testing and documentation using Postman",
-    ],
+  date: "March 2, 2026 – May 29, 2026",
+  role: "Frontend Developer & Intern Trainer",
+  company: "Inventron Technologies",
+  points: [
+    "Developed responsive and user-friendly web interfaces using HTML, CSS, JavaScript, and React.js",
+    "Worked with Next.js to build modern and dynamic frontend applications",
+    "Trained and mentored new interns in frontend development technologies",
+    "Guided interns in understanding frontend concepts, writing code, and developing project features",
+    "Resolved technical issues and supported team members during project development",
+  ],
   },
 ];
 
