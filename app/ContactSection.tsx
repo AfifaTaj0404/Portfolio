@@ -15,10 +15,10 @@ export default function Contact() {
 
     emailjs
       .sendForm(
-        "service_uydfwnq",
-        "template_fufdn58",
+        "service_h1jc8ik",
+        "template_fn678em",
         form.current,
-        "wlTsim-rw5e4zBNtH",
+        "dSTa12v1ualto6ITN",
       )
       .then(() => {
         alert("Message sent ✅");
