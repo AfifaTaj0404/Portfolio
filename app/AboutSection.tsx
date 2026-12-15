@@ -30,16 +30,11 @@ export default function About() {
 
           <p className="mt-6 text-gray-300 leading-relaxed">
             My name is{" "}
-            <span className="text-white font-semibold">Anurag Sharma</span>. I
-            am a Computer Science undergraduate at Jaypee University of
-            Engineering & Technology.
+            <span className="text-white font-semibold">Afifa Taj</span>.I am a Computer Science Engineering graduate from SJM Institute of Technology"
           </p>
 
           <p className="mt-4 text-gray-400 leading-relaxed">
-            I am a B.Tech Computer Science student (2022–2026) with hands-on
-            experience in full-stack development using React, Next.js, Node.js,
-            and AWS. I focus on building scalable, secure, and user-friendly
-            applications.
+            I am a Computer Science Engineering graduate (2025) from SJM Institute of Technology, Chitradurga, with hands-on experience in full-stack web development using React.js, Node.js, Express.js, and MongoDB. I focus on building responsive, user-friendly, and functional web applications. I am passionate about exploring new technologies and continuously improving my development skills.
           </p>
 
           <p className="mt-4 text-gray-400 leading-relaxed">
@@ -55,9 +50,6 @@ export default function About() {
             </span>
             <span className="bg-yellow-500/10 border border-yellow-500/30 text-yellow-400 px-3 py-1 rounded-full text-sm">
               MERN + Next.js
-            </span>
-            <span className="bg-yellow-500/10 border border-yellow-500/30 text-yellow-400 px-3 py-1 rounded-full text-sm">
-              AWS
             </span>
           </div>
         </motion.div>
