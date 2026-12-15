@@ -12,9 +12,9 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Anurag Sharma | Full Stack Developer",
+  title: "Afifa Taj| Full Stack Developer",
   description:
-    "Portfolio of Anurag Sharma – Full Stack Developer skilled in Next.js, MERN stack, and AWS.",
+    "Portfolio of Afifa Taj – Full Stack Developer skilled in React.js, Next.js, MERN Stack, Node.js, Express.js, MongoDB, and MySQL.”.",
 };
 
 export default function RootLayout({
