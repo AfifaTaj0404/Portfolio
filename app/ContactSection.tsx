@@ -96,7 +96,7 @@ export default function Contact() {
             <div className="bg-yellow-400 p-3 rounded-full text-black">
               <Mail />
             </div>
-            <p className="text-lg">anuragsharma73240@gmail.com</p>
+            <p className="text-lg">afifataj0404@gmail.com</p>
           </div>
 
           {/* PHONE */}
@@ -104,7 +104,7 @@ export default function Contact() {
             <div className="bg-yellow-400 p-3 rounded-full text-black">
               <Phone />
             </div>
-            <p className="text-lg">+91 9798318799</p>
+            <p className="text-lg">+91 9606695011</p>
           </div>
 
           {/* LOCATION */}
@@ -112,19 +112,19 @@ export default function Contact() {
             <div className="bg-yellow-400 p-3 rounded-full text-black">
               <MapPin />
             </div>
-            <p className="text-lg">Guna,Mp</p>
+            <p className="text-lg">Chitradurga</p>
           </div>
 
           {/* SOCIAL ICONS */}
           <div className="flex gap-4 mt-6">
             <a
-              href="https://github.com/wraith756"
+              href="https://github.com/AfifaTaj0404"
               className="bg-yellow-400 p-3 rounded-full text-black"
             >
               <FaGithub />
             </a>
             <a
-              href="https://www.linkedin.com/in/anurag-sharma-454750251/"
+              href="https://slinkedin.com/in/afifa-taj-2988a7399"
               className="bg-yellow-400 p-3 rounded-full text-black"
             >
               <FaLinkedin />
@@ -147,7 +147,7 @@ export default function Contact() {
 
       {/* FOOTER */}
       <div className="text-center mt-20 text-gray-400">
-        Made with <span className="text-yellow-400">❤</span> by Anurag Sharma
+        Made with <span className="text-yellow-400">❤</span> by Afifa Taj
       </div>
     </section>
   );
