@@ -1,162 +1,151 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 "use client";
 
 import { motion } from "framer-motion";
-import { ExternalLink } from "lucide-react";
-import { FaGithub } from "react-icons/fa";
 import Image from "next/image";
-import { useRouter } from "next/navigation";
-import ProjectsData from "./data/project"; // Importing the projects array
-// const projects = [
-//   {
-//     name: "Zenvilla",
-//     image: "/zenvilla.png",
-//     desc: "Real estate platform with advanced filtering and scalable backend",
-//     tech: ["Next.js", "Express", "PostgreSQL", "AWS"],
-//     live: "#",
-//     github: "https://github.com/wraith756/ZenVillLa",
-//   },
-//   {
-//     name: "E-Learning Platform",
-//     image: "/Elearning.png",
-//     desc: "A full-stack e-learning platform that allows teachers to create and manage courses with media uploads, while students can browse and access content seamlessly.",
-//     tech: ["Next.js", "Express", "PostgreSQL", "Supabase", "Tailwind CSS"],
-//     live: "#",
-//     github: "#",
-//   },
+import { useRef } from "react";
 
-//   {
-//     name: "BanterBox",
-//     image: "/BanterBox.png",
-//     desc: "Real-time chat app with Socket.io",
-//     tech: ["MongoDB", "Express", "React", "Node.js"],
-//     live: "#",
-//     github: "https://github.com/wraith756/BanterBox-Chat-App",
-//   },
-//   {
-//     name: "AI Chat Assistant",
-//     image: "/AI.png",
-//     desc: "Real-time AI chat app using Gemini API",
-//     tech: ["React", "Gemini API"],
-//     live: "#",
-//     github: "#",
-//   },
-//   {
-//     name: "ShadowDrop",
-//     image: "/shadowdrop.png",
-//     desc: "A fast, secure steganography system that encrypts and hides messages inside images using AES and LSB techniques.",
-//     tech: ["React", "FastAPI", "Cryptography", "NumPy", "Pillow"],
-//     live: "#",
-//     github: "https://github.com/wraith756/ShadowDrop",
-//   },
-//   {
-//     name: "Next-Gen Assistant",
-//     image: "/NextGEN.png",
-//     desc: "Next Gen-AI is a RAG-based intelligent assistant integrated with n8n to deliver context-aware, automated, and real-time responses across connected applications.",
-//     tech: ["Python", "FastAPI", "LangChain", "n8n", "OpenAI API"],
-//     live: "#",
-//     github: "#",
-//   },
-//   {
-//     name: "Twitter Sentiment Analysis",
-//     image: "/twitter.png",
-//     desc: "Real-time sentiment analysis system that scrapes Twitter data using Selenium and applies NLP and machine learning models to classify user sentiment.",
-//     tech: ["Python", "Selenium", "NLP", "Scikit-learn", "Pandas"],
-//     live: "#",
-//     github: "#",
-//   },
-// ];
+const skills = [
+  { name: "React", icon: "/skills/React.png", level: 90 },
+  { name: "Next.js", icon: "/skills/Next.js.png", level: 85 },
+  { name: "JavaScript", icon: "/skills/javascript.png", level: 88 },
+  { name: "Node.js", icon: "/skills/Node.js.png", level: 85 },
+  { name: "Python", icon: "/skills/Python.png", level: 80 },
+  { name: "FastAPI", icon: "/skills/FastAPI.png", level: 75 },
+  { name: "HTML5", icon: "/skills/HTML5.png", level: 92 },
+  { name: "GitHub", icon: "/skills/github.png", level: 85 },
+  { name: "Postman", icon: "/skills/Postman.png", level: 65 },
+  { name: "MongoDB", icon: "/skills/MongoDB.png", level: 65 },
+ 
+  
+];
 
-export default function Projects() {
-  const router = useRouter();
+// split rows
+const row1 = skills.slice(0, Math.ceil(skills.length / 2));
+const row2 = skills.slice(Math.ceil(skills.length / 2));
+
+export default function Skills() {
   return (
     <section
-      className="bg-[#0f0f0f] text-white py-24 px-6 md:px-20"
-      id="projects"
+      id="skills"
+      className="relative bg-[#0f0f0f] py-24 overflow-hidden"
     >
-      {/* HEADING */}
-      <motion.h2
-        initial={{ opacity: 0, y: 30 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        className="text-4xl md:text-5xl font-bold text-yellow-400 text-center mb-16"
-      >
-        Projects
-      </motion.h2>
+      {/* 🔥 BACKGROUND GLOW */}
+      <div className="absolute top-1/2 left-1/2 w-[700px] h-[700px] -translate-x-1/2 -translate-y-1/2 bg-yellow-500/5 blur-[120px] rounded-full" />
 
-      {/* GRID */}
-      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
-        {ProjectsData.slice(0, 6).map((project, index) => (
-          <motion.div
-            key={index}
-            initial={{ opacity: 0, y: 40 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ delay: index * 0.15 }}
-            className="group relative rounded-2xl overflow-hidden border border-white/10 bg-white/5 backdrop-blur-lg"
-          >
-            {/* IMAGE */}
-            <div className="relative overflow-hidden">
-              <Image
-                src={project.image}
-                alt={project.name}
-                width={500}
-                height={300}
-                className="w-full h-[200px] object-cover transition duration-500 group-hover:scale-110"
-              />
+      {/* 🔥 HEADER */}
+      <div className="relative z-10 text-center mb-16">
+        <span className="text-yellow-500 text-sm tracking-wider">
+          TECHNOLOGIES
+        </span>
 
-              {/* HOVER OVERLAY */}
-              <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition flex items-center justify-center gap-4">
-                {/* <a
-                  href={project.live}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="bg-yellow-400 text-black p-3 rounded-full hover:scale-110 transition"
-                >
-                  <ExternalLink size={18} />
-                </a> */}
+        <h2 className="text-4xl md:text-5xl font-bold text-white mt-2">
+          My <span className="text-yellow-500">Skills</span>
+        </h2>
 
-                <a
-                  href={project.github}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="bg-white text-black p-3 rounded-full hover:scale-110 transition"
-                >
-                  <FaGithub size={18} />
-                </a>
-              </div>
-            </div>
-
-            {/* CONTENT */}
-            <div className="p-5">
-              <h3 className="text-lg font-semibold mb-2 group-hover:text-yellow-300 transition">
-                {project.name}
-              </h3>
-
-              <p className="text-gray-400 text-sm">{project.desc}</p>
-
-              {/* TECH STACK */}
-              <div className="flex flex-wrap gap-2 mt-4">
-                {project.tech.map((t, i) => (
-                  <span
-                    key={i}
-                    className="text-xs bg-yellow-400/10 text-yellow-300 px-2 py-1 rounded"
-                  >
-                    {t}
-                  </span>
-                ))}
-              </div>
-            </div>
-          </motion.div>
-        ))}
+        <div className="w-16 h-1 bg-yellow-500 mx-auto mt-4 rounded-full" />
       </div>
 
-      {/* VIEW ALL BUTTON */}
-      <div className="flex justify-center mt-12">
-        <button
-          onClick={() => router.push("/project")}
-          className="bg-yellow-400 text-black px-6 py-3 rounded-full hover:bg-yellow-300 hover:scale-105 transition"
-        >
-          View All →
-        </button>
+      {/* 🔥 ROWS */}
+      <div className="relative z-10 space-y-10">
+        <MarqueeRow skills={row1} direction="left" speed={22} />
+        <MarqueeRow skills={row2} direction="right" speed={25} />
       </div>
     </section>
+  );
+}
+
+function MarqueeRow({
+  skills,
+  direction,
+  speed,
+}: {
+  skills: any[];
+  direction: "left" | "right";
+  speed: number;
+}) {
+  return (
+    <div className="overflow-hidden">
+      <motion.div
+        className="flex gap-6 w-max px-6"
+        animate={{
+          x: direction === "left" ? ["0%", "-50%"] : ["-50%", "0%"],
+        }}
+        transition={{
+          repeat: Infinity,
+          duration: speed,
+          ease: "linear",
+        }}
+      >
+        {[...skills, ...skills].map((skill, i) => (
+          <SkillCard key={i} skill={skill} />
+        ))}
+      </motion.div>
+    </div>
+  );
+}
+
+function SkillCard({ skill }: { skill: any }) {
+  const ref = useRef<HTMLDivElement>(null);
+
+  const handleMove = (e: React.MouseEvent) => {
+    if (!ref.current) return;
+
+    const rect = ref.current.getBoundingClientRect();
+    const x = e.clientX - rect.left;
+    const y = e.clientY - rect.top;
+
+    const rotateX = (y - rect.height / 2) / 18;
+    const rotateY = (rect.width / 2 - x) / 18;
+
+    ref.current.style.transform = `perspective(900px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.05)`;
+  };
+
+  const reset = () => {
+    if (!ref.current) return;
+    ref.current.style.transform =
+      "perspective(900px) rotateX(0) rotateY(0) scale(1)";
+  };
+
+  return (
+    <motion.div
+      ref={ref}
+      onMouseMove={handleMove}
+      onMouseLeave={reset}
+      whileHover={{ y: -6 }}
+      className="relative min-w-[120px] md:min-w-[150px] group cursor-pointer"
+    >
+      <div className="relative bg-[#111111]/80 border border-yellow-500/20 backdrop-blur-md rounded-2xl p-5 flex flex-col items-center gap-3 transition duration-300 hover:border-yellow-400/50">
+        {/* 🔥 GLOW */}
+        <div className="absolute inset-0 rounded-2xl bg-yellow-500/0 group-hover:bg-yellow-500/10 blur-xl transition-all duration-500" />
+
+        {/* 🔥 ICON */}
+        <div className="relative">
+          <div className="absolute inset-0 bg-yellow-500/20 blur-xl opacity-0 group-hover:opacity-100 transition" />
+          <Image
+            src={skill.icon}
+            alt={skill.name}
+            width={40}
+            height={40}
+            className="relative z-10 object-contain"
+          />
+        </div>
+
+        {/* 🔥 NAME */}
+        <p className="text-sm font-medium text-gray-300 group-hover:text-yellow-400 transition">
+          {skill.name}
+        </p>
+
+        {/* 🔥 PROGRESS BAR */}
+        <div className="w-full h-1 bg-gray-700 rounded-full overflow-hidden">
+          <motion.div
+            className="h-full bg-yellow-500 rounded-full"
+            initial={{ width: 0 }}
+            whileInView={{ width: `${skill.level}%` }}
+            transition={{ duration: 1 }}
+          />
+        </div>
+      </div>
+    </motion.div>
   );
 }
