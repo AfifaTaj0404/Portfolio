@@ -21,12 +21,12 @@ export default function Hero() {
   const socialLinks = [
     {
       icon: FaLinkedin,
-      href: "https://www.linkedin.com/in/anurag-sharma-454750251/",
+      href: "https://www.linkedin.com/in/afifa-taj-2988a7399",
       label: "LinkedIn",
     },
-    { icon: FaGithub, href: "https://github.com/wraith756", label: "GitHub" },
-    { icon: FaWhatsapp, href: "https://wa.me/9798318799", label: "WhatsApp" },
-    { icon: FaPhone, href: "tel:+919798318799", label: "Phone" },
+    { icon: FaGithub, href: "github.com/afifaTaj0404", label: "GitHub" },
+    { icon: FaWhatsapp, href: "https://wa.me/9606695011", label: "WhatsApp" },
+    { icon: FaPhone, href: "tel:+919606695011", label: "Phone" },
   ];
 
   const techStack = [
@@ -34,13 +34,10 @@ export default function Hero() {
     "React",
     "Node.js",
     "MongoDB",
-    "AWS",
-    "TypeScript",
     "JavaScript",
     "Python",
     "FastAPI",
     "PostgreSQL",
-    "NLP",
   ];
 
   const scrollToSection = (href: string) => {
@@ -146,8 +143,8 @@ export default function Hero() {
 
             {/* Title */}
             <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white mb-4">
-              Anurag
-              <span className="text-yellow-500"> Sharma</span>
+              Afifa 
+              <span className="text-yellow-500"> Taj</span>
             </h1>
 
             {/* Subtitle */}
@@ -157,9 +154,7 @@ export default function Hero() {
 
             {/* Description */}
             <p className="text-gray-400 text-base sm:text-lg leading-relaxed max-w-xl mx-auto lg:mx-0 mb-8">
-              Computer Science student passionate about building scalable web
-              applications with modern technologies. Specialized in Next.js,
-              MERN stack, and cloud architecture.
+             Computer Science Engineering graduate passionate about building responsive and user-friendly web applications using modern technologies. Experienced in frontend and full-stack development with React.js, Next.js, Node.js, Express.js, MongoDB, and MySQL. Interested in exploring new technologies and continuously improving my software development skills.
             </p>
 
             {/* CTA Buttons */}
@@ -233,7 +228,7 @@ export default function Hero() {
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent z-10" />
                 <Image
                   src="/Photo.jpg"
-                  alt="Anurag Sharma"
+                  alt="Afifa Taj"
                   width={400}
                   height={400}
                   className="object-cover w-full h-full scale-110"
