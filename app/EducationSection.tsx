@@ -6,20 +6,20 @@ import { motion } from "framer-motion";
 
 const educationData = [
   {
-    year: "2022 – 2026",
+    year: "2021 – 2025",
     title: "B.Tech — Computer Science & Engineering",
-    school: "Jaypee University of Engineering & Technology",
+    school: " SJM Institute of Technology, Chitradurga",
   },
   {
-    year: "XII (CBSE)",
-    title: "Higher Secondary Education",
-    school: "Millia Convent English School",
-  },
-  {
-    year: "X (CBSE)",
-    title: "Secondary Education",
-    school: "Bijendra Public School",
-  },
+  year: "XII (PUC)",
+  title: "Pre-University Education",
+  school: "Don Bosco PU College",
+},
+{
+  year: "X (SSLC)",
+  title: "Secondary Education",
+  school: "Sri Sampige Siddeswara High School",
+},
 ];
 
 export default function Education() {
